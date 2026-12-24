@@ -87,7 +87,7 @@
     .faq-q .arrow { transition: transform 0.2s; font-size: 0.8rem; color: var(--muted); }
     .faq-q.open .arrow { transform: rotate(180deg); }
     .faq-a { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s; font-size: 0.9rem; line-height: 1.65; color: #374151; background: #fafffe; }
-    .faq-a.open { max-height: 300px; padding: 14px 20px 18px; }
+    .faq-a.open { max-height: 800px; padding: 14px 20px 18px; }
     .adsbygoogle { display: block; margin: 28px auto; max-width: 728px; }
     ins.adsbygoogle[data-ads-status="unfilled"] { display: none !important; margin: 0 !important; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 0.88rem; font-weight: 600; text-decoration: none; margin-bottom: 20px; }
@@ -95,7 +95,7 @@
     footer { background: var(--text); color: #9ca3af; text-align: center; padding: 28px 24px; font-size: 0.85rem; margin-top: 48px; }
     footer a { color: #9ca3af; text-decoration: none; }
     footer a:hover { color: white; }
-    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .result-breakdown { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .result-breakdown { grid-template-columns: 1fr; } .faq-a.open { max-height: 900px; } }
       nav {
       background: #0f9e6e;
       border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -128,7 +128,7 @@
       "name": "When can I enroll in ACA marketplace health insurance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open enrollment for 2027 ACA marketplace plans runs November 1, 2026 through January 15, 2027, with coverage beginning January 1 (February 1 for enrollments completed after December 15). Outside open enrollment, a Special Enrollment Period (SEP) lets you enroll within 60 days of a qualifying life event: losing employer coverage, getting married, having or adopting a child, moving to a new state, or experiencing a significant income change. If your income drops mid-year and you become newly eligible for subsidies, that income change itself can trigger an SEP."
+        "text": "Open enrollment for 2027 ACA marketplace plans on HealthCare.gov began November 1, 2026. CMS extended the federal deadlines: enroll by December 22, 2026 for coverage starting January 1, 2027, and by January 31, 2027 for coverage starting February 1, 2027. State-based marketplaces may set different dates. After open enrollment ends, a Special Enrollment Period lets you enroll within 60 days of a qualifying life event such as losing employer coverage, getting married, having or adopting a child, or moving to a new coverage area. If you already have qualifying coverage and an income drop makes you newly eligible for premium tax credits, that change can also trigger a Special Enrollment Period."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "What if my income is below 100% of the Federal Poverty Level?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Below 100% FPL, you don't qualify for ACA marketplace subsidies — but in the 40 states (plus D.C.) that have expanded Medicaid, you likely qualify for Medicaid at little to no cost. In the 10 states that have not expanded Medicaid, a coverage gap may exist where you earn too much for Medicaid but too little for subsidies. If you're in that situation, contact your state Medicaid office or a free local navigator (find one at localhelp.healthcare.gov) — some states have additional programs that may help."
+        "text": "Below 100% of the Federal Poverty Level, you generally do not qualify for ACA marketplace subsidies. In the 40 states plus D.C. that have expanded Medicaid, adults with income up to 138% of FPL typically qualify for Medicaid at little or no cost. Ten states have not expanded Medicaid; in most of those states a coverage gap can exist if you earn too much for Medicaid but too little for subsidies. If you are in that situation, contact your state Medicaid office or a free local navigator at localhelp.healthcare.gov. Some states have additional programs that may help."
       }
     },
     {
@@ -144,7 +144,7 @@
       "name": "Can I get subsidies if my employer offers health insurance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generally, no — if your employer offers coverage that meets minimum standards, you can't get marketplace subsidies. For 2026, employer coverage is considered \"unaffordable\" if the employee-only premium exceeds 9.02% of your household income. A key 2022 rule change — the \"family glitch\" fix — now means that family affordability is evaluated based on the actual cost of family coverage (not just the employee-only cost). If adding family members to your workplace plan costs more than 10.22% of income, those family members may now qualify for marketplace subsidies even if you don't."
+        "text": "Generally, no. If your employer offers coverage that is affordable and meets minimum value, you cannot get marketplace subsidies. For 2027 plan years, employer coverage is considered unaffordable if your share of the lowest-cost employee-only premium exceeds 10.22% of household income. Under the family glitch fix, family members are tested separately: if the cost to cover the employee plus family members exceeds that same 10.22% of household income, those family members may qualify for marketplace subsidies even if the employee's self-only coverage is affordable."
       }
     },
     {
@@ -152,7 +152,7 @@
       "name": "What's the difference between Bronze, Silver, Gold, and Platinum plans?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All metal tiers cover the same essential health benefits — the difference is how you split costs with the insurer. Bronze: lowest premium, highest deductible (typically $6,000–$8,000). Silver: mid-range premium, mid-range deductible ($2,000–$4,500 standard; as low as $200–$500 with CSR for incomes under 250% FPL). Gold: higher premium, lower deductible (~$1,000–$2,000). Platinum: highest premium, lowest cost-sharing (covers 90% of costs). If your income is under 250% FPL, Silver with CSR is almost always the best deal — the reduced deductible is worth far more than the premium difference compared to Bronze."
+        "text": "All metal tiers cover the same essential health benefits. The difference is how you split costs with the insurer. Bronze has the lowest premium and the highest deductible, typically $6,000 to $8,000. Silver has a mid-range premium and deductible, about $3,000 to $5,000 on a standard plan, or as low as $200 to $500 with cost-sharing reductions if income is under 250% of FPL. Gold has a higher premium and a lower deductible, about $500 to $1,500. Platinum has the highest premium and the lowest cost-sharing, covering about 90% of costs, with deductibles often $0 to $500. If your income is under 250% of FPL, Silver with cost-sharing reductions is usually the best value because the lower deductible can outweigh a higher monthly premium compared with Bronze."
       }
     },
     {
@@ -160,7 +160,7 @@
       "name": "What happens if I underestimate my income and get too large a subsidy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — if you claimed too large a subsidy based on your estimated income and your actual income came in higher, you'll repay the difference when you file your federal tax return (Form 8962). Repayment caps apply: at 100–200% FPL, the max repayment is $350 (individual) or $700 (family). At 300–400% FPL, the cap is $1,425–$2,850. Above 400% FPL, there is no cap — you repay the full excess subsidy with no limit. The best protection: update your marketplace income estimate whenever your earnings change by more than $5,000 during the year."
+        "text": "If you received more advance premium tax credit than your actual income supports, you repay the excess when you file your federal tax return on Form 8962. Starting with tax year 2026, repayment caps no longer apply, so you must repay the full excess subsidy with no income-based limit. If you earned less than estimated, you may receive an additional credit. Update your marketplace income estimate whenever earnings, household size, or job-based coverage change so the monthly subsidy stays accurate."
       }
     }
   ]
@@ -293,23 +293,23 @@
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">When can I enroll in ACA marketplace health insurance? <span class="arrow">▼</span></button>
-      <div class="faq-a">For 2027 coverage, you qualify for the ACA premium tax credit if your income is between 100% and 400% of the Federal Poverty Level — approximately $15,650 to $62,600 for a single person, or $32,150 to $128,600 for a family of four. The enhanced subsidies that allowed higher earners to qualify expired January 1, 2026.</div>
+      <div class="faq-a">Open enrollment for 2027 ACA marketplace plans on HealthCare.gov began November 1, 2026. CMS extended the federal deadlines: enroll by December 22, 2026 for coverage starting January 1, 2027, and by January 31, 2027 for coverage starting February 1, 2027. State-based marketplaces may set different dates. After open enrollment ends, a Special Enrollment Period lets you enroll within 60 days of a qualifying life event such as losing employer coverage, getting married, having or adopting a child, or moving to a new coverage area. If you already have qualifying coverage and an income drop makes you newly eligible for premium tax credits, that change can also trigger a Special Enrollment Period.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What if my income is below 100% of the Federal Poverty Level? <span class="arrow">▼</span></button>
-      <div class="faq-a">Your subsidy equals the benchmark plan premium minus the amount you're required to contribute based on your income percentage. For example, at 200% FPL (about $31,300 for a single person), you contribute around 6.5% of income — roughly $170/month — and the government covers the rest of the second-lowest-cost silver plan premium.</div>
+      <div class="faq-a">Below 100% of the Federal Poverty Level, you generally do not qualify for ACA marketplace subsidies. In the 40 states plus D.C. that have expanded Medicaid, adults with income up to 138% of FPL typically qualify for Medicaid at little or no cost. Ten states have not expanded Medicaid; in most of those states a coverage gap can exist if you earn too much for Medicaid but too little for subsidies. If you are in that situation, contact your state Medicaid office or a free local navigator at localhelp.healthcare.gov. Some states have additional programs that may help.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">Can I get subsidies if my employer offers health insurance? <span class="arrow">▼</span></button>
-      <div class="faq-a">Yes — during open enrollment (November 1 through January 15 for most states), you can apply through your state marketplace or Healthcare.gov. Special enrollment periods are available year-round if you have a qualifying life event like losing job-based coverage, getting married, or having a child.</div>
+      <div class="faq-a">Generally, no. If your employer offers coverage that is affordable and meets minimum value, you cannot get marketplace subsidies. For 2027 plan years, employer coverage is considered unaffordable if your share of the lowest-cost employee-only premium exceeds 10.22% of household income. Under the family glitch fix, family members are tested separately: if the cost to cover the employee plus family members exceeds that same 10.22% of household income, those family members may qualify for marketplace subsidies even if the employee's self-only coverage is affordable.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What's the difference between Bronze, Silver, Gold, and Platinum plans? <span class="arrow">▼</span></button>
-      <div class="faq-a">You can use any subsidy amount toward any metal tier plan — bronze, silver, gold, or platinum. Silver plans also qualify for cost-sharing reductions (lower deductibles and copays) if your income is under 250% FPL, making them often the best value at that income range.</div>
+      <div class="faq-a">All metal tiers cover the same essential health benefits. The difference is how you split costs with the insurer. Bronze has the lowest premium and the highest deductible, typically $6,000 to $8,000. Silver has a mid-range premium and deductible, about $3,000 to $5,000 on a standard plan, or as low as $200 to $500 with cost-sharing reductions if income is under 250% of FPL. Gold has a higher premium and a lower deductible, about $500 to $1,500. Platinum has the highest premium and the lowest cost-sharing, covering about 90% of costs, with deductibles often $0 to $500. If your income is under 250% of FPL, Silver with cost-sharing reductions is usually the best value because the lower deductible can outweigh a higher monthly premium compared with Bronze.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What happens if I underestimate my income and get too large a subsidy? <span class="arrow">▼</span></button>
-      <div class="faq-a">Advance payments of the tax credit (APTC) go directly to your insurer to lower monthly premiums. When you file taxes, you reconcile actual income against estimates. If you earned more than expected, you may owe some back; if you earned less, you may receive a larger credit. Report income changes to your marketplace promptly to avoid a year-end surprise.</div>
+      <div class="faq-a">If you received more advance premium tax credit than your actual income supports, you repay the excess when you file your federal tax return on Form 8962. Starting with tax year 2026, repayment caps no longer apply, so you must repay the full excess subsidy with no income-based limit. If you earned less than estimated, you may receive an additional credit. Update your marketplace income estimate whenever earnings, household size, or job-based coverage change so the monthly subsidy stays accurate.</div>
     </div>
   </div>
 
