@@ -87,7 +87,7 @@
     .faq-q .arrow { transition: transform 0.2s; font-size: 0.8rem; color: var(--muted); }
     .faq-q.open .arrow { transform: rotate(180deg); }
     .faq-a { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s; font-size: 0.9rem; line-height: 1.65; color: #374151; background: #fafffe; }
-    .faq-a.open { max-height: 300px; padding: 14px 20px 18px; }
+    .faq-a.open { max-height: 800px; padding: 14px 20px 18px; }
     .adsbygoogle { display: block; margin: 28px auto; max-width: 728px; }
     ins.adsbygoogle[data-ads-status="unfilled"] { display: none !important; margin: 0 !important; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 0.88rem; font-weight: 600; text-decoration: none; margin-bottom: 20px; }
@@ -95,7 +95,7 @@
     footer { background: var(--text); color: #9ca3af; text-align: center; padding: 28px 24px; font-size: 0.85rem; margin-top: 48px; }
     footer a { color: #9ca3af; text-decoration: none; }
     footer a:hover { color: white; }
-    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .result-breakdown { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .result-breakdown { grid-template-columns: 1fr; } .faq-a.open { max-height: 900px; } }
       nav {
       background: #0f9e6e;
       border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -128,7 +128,7 @@
       "name": "When can I enroll in ACA marketplace health insurance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open enrollment for 2027 ACA marketplace plans runs November 1, 2026 through January 15, 2027, with coverage beginning January 1 (February 1 for enrollments completed after December 15). Outside open enrollment, a Special Enrollment Period (SEP) lets you enroll within 60 days of a qualifying life event: losing employer coverage, getting married, having or adopting a child, moving to a new state, or experiencing a significant income change. If your income drops mid-year and you become newly eligible for subsidies, that income change itself can trigger an SEP."
+        "text": "Open enrollment for 2027 ACA marketplace plans on HealthCare.gov began November 1, 2026. CMS extended the federal deadlines: enroll by December 22, 2026 for coverage starting January 1, 2027, and by January 31, 2027 for coverage starting February 1, 2027. State-based marketplaces may set different dates. After open enrollment ends, a Special Enrollment Period lets you enroll within 60 days of a qualifying life event such as losing employer coverage, getting married, having or adopting a child, or moving to a new coverage area. If you already have qualifying coverage and an income drop makes you newly eligible for premium tax credits, that change can also trigger a Special Enrollment Period."
       }
     },
     {
@@ -136,7 +136,7 @@
       "name": "What if my income is below 100% of the Federal Poverty Level?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Below 100% FPL, you don't qualify for ACA marketplace subsidies — but in the 40 states (plus D.C.) that have expanded Medicaid, you likely qualify for Medicaid at little to no cost. In the 10 states that have not expanded Medicaid, a coverage gap may exist where you earn too much for Medicaid but too little for subsidies. If you're in that situation, contact your state Medicaid office or a free local navigator (find one at localhelp.healthcare.gov) — some states have additional programs that may help."
+        "text": "Below 100% of the Federal Poverty Level, you generally do not qualify for ACA marketplace subsidies. In the 40 states plus D.C. that have expanded Medicaid, adults with income up to 138% of FPL typically qualify for Medicaid at little or no cost. Ten states have not expanded Medicaid; in most of those states a coverage gap can exist if you earn too much for Medicaid but too little for subsidies. If you are in that situation, contact your state Medicaid office or a free local navigator at localhelp.healthcare.gov. Some states have additional programs that may help."
       }
     },
     {
@@ -144,7 +144,7 @@
       "name": "Can I get subsidies if my employer offers health insurance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generally, no — if your employer offers coverage that meets minimum standards, you can't get marketplace subsidies. For 2026, employer coverage is considered \"unaffordable\" if the employee-only premium exceeds 9.02% of your household income. A key 2022 rule change — the \"family glitch\" fix — now means that family affordability is evaluated based on the actual cost of family coverage (not just the employee-only cost). If adding family members to your workplace plan costs more than 10.22% of income, those family members may now qualify for marketplace subsidies even if you don't."
+        "text": "Generally, no. If your employer offers coverage that is affordable and meets minimum value, you cannot get marketplace subsidies. For 2027 plan years, employer coverage is considered unaffordable if your share of the lowest-cost employee-only premium exceeds 10.22% of household income. Under the family glitch fix, family members are tested separately: if the cost to cover the employee plus family members exceeds that same 10.22% of household income, those family members may qualify for marketplace subsidies even if the employee's self-only coverage is affordable."
       }
     },
     {
@@ -152,7 +152,7 @@
       "name": "What's the difference between Bronze, Silver, Gold, and Platinum plans?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "All metal tiers cover the same essential health benefits — the difference is how you split costs with the insurer. Bronze: lowest premium, highest deductible (typically $6,000–$8,000). Silver: mid-range premium, mid-range deductible ($2,000–$4,500 standard; as low as $200–$500 with CSR for incomes under 250% FPL). Gold: higher premium, lower deductible (~$1,000–$2,000). Platinum: highest premium, lowest cost-sharing (covers 90% of costs). If your income is under 250% FPL, Silver with CSR is almost always the best deal — the reduced deductible is worth far more than the premium difference compared to Bronze."
+        "text": "All metal tiers cover the same essential health benefits. The difference is how you split costs with the insurer. Bronze has the lowest premium and the highest deductible, typically $6,000 to $8,000. Silver has a mid-range premium and deductible, about $3,000 to $5,000 on a standard plan, or as low as $200 to $500 with cost-sharing reductions if income is under 250% of FPL. Gold has a higher premium and a lower deductible, about $500 to $1,500. Platinum has the highest premium and the lowest cost-sharing, covering about 90% of costs, with deductibles often $0 to $500. If your income is under 250% of FPL, Silver with cost-sharing reductions is usually the best value because the lower deductible can outweigh a higher monthly premium compared with Bronze."
       }
     },
     {
@@ -160,7 +160,7 @@
       "name": "What happens if I underestimate my income and get too large a subsidy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes — if you claimed too large a subsidy based on your estimated income and your actual income came in higher, you'll repay the difference when you file your federal tax return (Form 8962). Repayment caps apply: at 100–200% FPL, the max repayment is $350 (individual) or $700 (family). At 300–400% FPL, the cap is $1,425–$2,850. Above 400% FPL, there is no cap — you repay the full excess subsidy with no limit. The best protection: update your marketplace income estimate whenever your earnings change by more than $5,000 during the year."
+        "text": "If you received more advance premium tax credit than your actual income supports, you repay the excess when you file your federal tax return on Form 8962. Starting with tax year 2026, repayment caps no longer apply, so you must repay the full excess subsidy with no income-based limit. If you earned less than estimated, you may receive an additional credit. Update your marketplace income estimate whenever earnings, household size, or job-based coverage change so the monthly subsidy stays accurate."
       }
     }
   ]
@@ -293,33 +293,23 @@
     <h2>Frequently Asked Questions</h2>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">When can I enroll in ACA marketplace health insurance? <span class="arrow">▼</span></button>
-      <div class="faq-a">
-      <p>Open enrollment for 2027 ACA marketplace plans runs November 1, 2026 through January 15, 2027, with coverage beginning January 1 (February 1 for enrollments completed after December 15). Outside open enrollment, a Special Enrollment Period (SEP) lets you enroll within 60 days of a qualifying life event: losing employer coverage, getting married, having or adopting a child, moving to a new state, or experiencing a significant income change. If your income drops mid-year and you become newly eligible for subsidies, that income change itself can trigger an SEP.</p>
-    </div>
+      <div class="faq-a">Open enrollment for 2027 ACA marketplace plans on HealthCare.gov began November 1, 2026. CMS extended the federal deadlines: enroll by December 22, 2026 for coverage starting January 1, 2027, and by January 31, 2027 for coverage starting February 1, 2027. State-based marketplaces may set different dates. After open enrollment ends, a Special Enrollment Period lets you enroll within 60 days of a qualifying life event such as losing employer coverage, getting married, having or adopting a child, or moving to a new coverage area. If you already have qualifying coverage and an income drop makes you newly eligible for premium tax credits, that change can also trigger a Special Enrollment Period.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What if my income is below 100% of the Federal Poverty Level? <span class="arrow">▼</span></button>
-      <div class="faq-a">
-      <p>Below 100% FPL, you don't qualify for ACA marketplace subsidies — but in the 40 states (plus D.C.) that have expanded Medicaid, you likely qualify for Medicaid at little to no cost. In the 10 states that have not expanded Medicaid, a coverage gap may exist where you earn too much for Medicaid but too little for subsidies. If you're in that situation, contact your state Medicaid office or a free local navigator (find one at localhelp.healthcare.gov) — some states have additional programs that may help.</p>
-    </div>
+      <div class="faq-a">Below 100% of the Federal Poverty Level, you generally do not qualify for ACA marketplace subsidies. In the 40 states plus D.C. that have expanded Medicaid, adults with income up to 138% of FPL typically qualify for Medicaid at little or no cost. Ten states have not expanded Medicaid; in most of those states a coverage gap can exist if you earn too much for Medicaid but too little for subsidies. If you are in that situation, contact your state Medicaid office or a free local navigator at localhelp.healthcare.gov. Some states have additional programs that may help.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">Can I get subsidies if my employer offers health insurance? <span class="arrow">▼</span></button>
-      <div class="faq-a">
-      <p>Generally, no — if your employer offers coverage that meets minimum standards, you can't get marketplace subsidies. For 2026, employer coverage is considered "unaffordable" if the employee-only premium exceeds 9.02% of your household income. A key 2022 rule change — the "family glitch" fix — now means that family affordability is evaluated based on the actual cost of family coverage (not just the employee-only cost). If adding family members to your workplace plan costs more than 10.22% of income, those family members may now qualify for marketplace subsidies even if you don't.</p>
-    </div>
+      <div class="faq-a">Generally, no. If your employer offers coverage that is affordable and meets minimum value, you cannot get marketplace subsidies. For 2027 plan years, employer coverage is considered unaffordable if your share of the lowest-cost employee-only premium exceeds 10.22% of household income. Under the family glitch fix, family members are tested separately: if the cost to cover the employee plus family members exceeds that same 10.22% of household income, those family members may qualify for marketplace subsidies even if the employee's self-only coverage is affordable.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What's the difference between Bronze, Silver, Gold, and Platinum plans? <span class="arrow">▼</span></button>
-      <div class="faq-a">
-      <p>All metal tiers cover the same essential health benefits — the difference is how you split costs with the insurer. Bronze: lowest premium, highest deductible (typically $6,000–$8,000). Silver: mid-range premium, mid-range deductible ($2,000–$4,500 standard; as low as $200–$500 with CSR for incomes under 250% FPL). Gold: higher premium, lower deductible (~$1,000–$2,000). Platinum: highest premium, lowest cost-sharing (covers 90% of costs). If your income is under 250% FPL, Silver with CSR is almost always the best deal — the reduced deductible is worth far more than the premium difference compared to Bronze.</p>
-    </div>
+      <div class="faq-a">All metal tiers cover the same essential health benefits. The difference is how you split costs with the insurer. Bronze has the lowest premium and the highest deductible, typically $6,000 to $8,000. Silver has a mid-range premium and deductible, about $3,000 to $5,000 on a standard plan, or as low as $200 to $500 with cost-sharing reductions if income is under 250% of FPL. Gold has a higher premium and a lower deductible, about $500 to $1,500. Platinum has the highest premium and the lowest cost-sharing, covering about 90% of costs, with deductibles often $0 to $500. If your income is under 250% of FPL, Silver with cost-sharing reductions is usually the best value because the lower deductible can outweigh a higher monthly premium compared with Bronze.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)">What happens if I underestimate my income and get too large a subsidy? <span class="arrow">▼</span></button>
-      <div class="faq-a">
-      <p>Yes — if you claimed too large a subsidy based on your estimated income and your actual income came in higher, you'll repay the difference when you file your federal tax return (Form 8962). Repayment caps apply: at 100–200% FPL, the max repayment is $350 (individual) or $700 (family). At 300–400% FPL, the cap is $1,425–$2,850. Above 400% FPL, there is no cap — you repay the full excess subsidy with no limit. The best protection: update your marketplace income estimate whenever your earnings change by more than $5,000 during the year.</p>
-    </div>
+      <div class="faq-a">If you received more advance premium tax credit than your actual income supports, you repay the excess when you file your federal tax return on Form 8962. Starting with tax year 2026, repayment caps no longer apply, so you must repay the full excess subsidy with no income-based limit. If you earned less than estimated, you may receive an additional credit. Update your marketplace income estimate whenever earnings, household size, or job-based coverage change so the monthly subsidy stays accurate.</div>
     </div>
   </div>
 
@@ -513,3 +503,251 @@
         </tbody>
       </table>
     </div>
+    <p style="font-size:0.82rem;color:#6b7280;margin:10px 0 0;"><strong>Takeaway:</strong> Earning just $1,000 more can cost $1,000+ in lost subsidies near key FPL thresholds. Self-employed filers and gig workers can often reduce their MAGI through retirement contributions (SEP-IRA, Solo 401k) or HSA contributions to stay below a cliff. A navigator or broker can model this for you at no cost. 2026 FPL values; 48 contiguous states. 2026 FPL values used for 2027 coverage year per IRS Revenue Procedure 2026-26.</p>
+  </div>
+
+  <!-- When to Shop Around / Talk to a Navigator -->
+  <div style="background:white;border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);padding:28px 32px;margin-bottom:32px;">
+    <h2 style="font-size:1.2rem;font-weight:800;color:var(--text);margin:0 0 6px;">2027 Special Enrollment Period — Qualifying Life Events &amp; Enrollment Windows</h2>
+    <p style="color:#374151;font-size:0.9rem;margin:0 0 12px;">Miss open enrollment? A qualifying life event (QLE) triggers a Special Enrollment Period (SEP) — typically 60 days from the event date. Here are the most common QLEs, the enrollment window, and whether your subsidy still applies:</p>
+    <div style="overflow-x:auto;margin-bottom:8px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.88rem;">
+        <thead>
+          <tr style="background:var(--primary);color:#fff;">
+            <th style="padding:10px 12px;text-align:left;">Qualifying Life Event</th>
+            <th style="padding:10px 12px;text-align:center;">SEP Window</th>
+            <th style="padding:10px 12px;text-align:center;">Retroactive Coverage?</th>
+            <th style="padding:10px 12px;text-align:left;">Subsidy Eligible?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#f9fafb;">
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Lost employer health coverage (layoff, quit, hours cut)</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Day 1 of following month</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — most common pathway</td>
+          </tr>
+          <tr>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Marriage</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of marriage</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — new household income calculation</td>
+          </tr>
+          <tr style="background:#f9fafb;">
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Birth or adoption of a child</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of birth/adoption</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — household size increases</td>
+          </tr>
+          <tr>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Divorce or legal separation</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Day 1 of following month</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — income may drop significantly</td>
+          </tr>
+          <tr style="background:#f9fafb;">
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Moved to a new coverage area (different zip/county)</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of move</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — new benchmark premiums apply</td>
+          </tr>
+          <tr>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Turned 26 — aged off parent's plan</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Day of birthday</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — often subsidy-eligible at 26</td>
+          </tr>
+          <tr style="background:#f9fafb;">
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Gained citizenship or lawful immigration status</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of status</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — if income-eligible</td>
+          </tr>
+          <tr>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Lost Medicaid or CHIP eligibility</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of loss</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — immediate marketplace access</td>
+          </tr>
+          <tr style="background:#f9fafb;">
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">Death of the policyholder (you lost dependent coverage)</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">60 days</td>
+            <td style="padding:9px 12px;text-align:center;border-bottom:1px solid #e5e7eb;">Date of death</td>
+            <td style="padding:9px 12px;border-bottom:1px solid #e5e7eb;">✅ Yes — income likely changes</td>
+          </tr>
+          <tr>
+            <td style="padding:9px 12px;">No qualifying event — open enrollment only</td>
+            <td style="padding:9px 12px;text-align:center;">Nov 1 – Jan 15</td>
+            <td style="padding:9px 12px;text-align:center;">Jan 1 (or Feb 1 if enrolled after Jan 15)</td>
+            <td style="padding:9px 12px;">✅ Yes — standard enrollment window</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:#6b7280;font-size:0.82rem;margin:0 0 32px;">SEP window begins on the date of the qualifying event. Enroll by day 60 for uninterrupted coverage. Source: healthcare.gov 2026 (applies to 2027 coverage year).</p>
+
+    <h2 style="font-size:1.2rem;font-weight:800;color:var(--text);margin:0 0 6px;">2027 ACA Subsidy Eligibility — Income Limits by Household Size</h2>
+    <p style="font-size:0.85rem;color:#6b7280;margin:0 0 14px;">You qualify for premium tax credits if your income falls between 100% and 400% of the Federal Poverty Level (FPL). 2027 uses 2026 Federal Poverty Guidelines per IRS rules. The 400% FPL cliff applies. Starting tax year 2026, excess subsidy repayment is uncapped — budget conservatively.</p>
+    <div style="overflow-x:auto;margin-bottom:6px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.87rem;">
+        <thead>
+          <tr style="background:#f0fdf9;">
+            <th style="padding:9px 12px;text-align:left;border:1px solid #bae6fd;font-weight:700;">Household Size</th>
+            <th style="padding:9px 12px;text-align:right;border:1px solid #bae6fd;font-weight:700;">100% FPL<br><span style="font-weight:400;font-size:0.8rem;">Medicaid cutoff*</span></th>
+            <th style="padding:9px 12px;text-align:right;border:1px solid #bae6fd;font-weight:700;">150% FPL<br><span style="font-weight:400;font-size:0.8rem;">$0 premium CSR</span></th>
+            <th style="padding:9px 12px;text-align:right;border:1px solid #bae6fd;font-weight:700;">200% FPL<br><span style="font-weight:400;font-size:0.8rem;">Strong CSR</span></th>
+            <th style="padding:9px 12px;text-align:right;border:1px solid #bae6fd;font-weight:700;">300% FPL<br><span style="font-weight:400;font-size:0.8rem;">Moderate subsidy</span></th>
+            <th style="padding:9px 12px;text-align:right;border:1px solid #bae6fd;font-weight:700;">400% FPL<br><span style="font-weight:400;font-size:0.8rem;">Cliff threshold</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">1 person</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$15,960</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$23,940</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$31,920</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$47,880</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$63,840</td></tr>
+          <tr style="background:#f9fafb;"><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">2 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$21,150</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$31,725</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$42,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$63,450</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$84,600</td></tr>
+          <tr><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">3 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$26,650</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$39,975</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$53,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$79,950</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$106,600</td></tr>
+          <tr style="background:#f9fafb;"><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">4 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$33,000</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$49,500</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$66,000</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$99,000</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$132,000</td></tr>
+          <tr><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">5 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$37,650</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$56,475</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$75,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$112,950</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$150,600</td></tr>
+          <tr style="background:#f9fafb;"><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">6 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$43,150</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$64,725</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$86,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$129,450</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$172,600</td></tr>
+          <tr><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">7 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$48,650</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$72,975</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$97,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$145,950</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$194,600</td></tr>
+          <tr style="background:#f9fafb;"><td style="padding:8px 12px;border:1px solid #e5e7eb;font-weight:600;">8 people</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$54,150</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$81,225</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$108,300</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$162,450</td><td style="padding:8px 12px;border:1px solid #e5e7eb;text-align:right;">$216,600</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.82rem;color:#6b7280;margin:0 0 32px;">* Medicaid threshold is 138% FPL in expansion states. Alaska and Hawaii have higher FPL baselines. Source: HHS 2026 Federal Poverty Guidelines (used for 2027 coverage per IRS Rev. Proc. 2026-26).</p>
+
+    <h2 style="font-size:1.2rem;font-weight:800;color:var(--text);margin:0 0 14px;">When to Work with a Free Navigator or Insurance Broker</h2>
+    <p style="color:#374151;font-size:0.92rem;line-height:1.75;margin-bottom:12px;">The ACA marketplace has free, federally funded enrollment assistors called Navigators and Certified Application Counselors who can help you compare plans, verify your subsidy eligibility, and enroll — at no cost to you. Find one at <strong>localhelp.healthcare.gov</strong>. These professionals are especially helpful if you have complex income situations (self-employed, gig work, mixed household income sources), if you're transitioning off employer coverage, or if you're near the Medicaid eligibility threshold and need to understand your specific state's rules.</p>
+    <p style="color:#374151;font-size:0.92rem;line-height:1.75;margin-bottom:0;">Marketplace-certified insurance brokers (agents) are another strong option: they're trained in ACA plan options, can compare every plan available in your area simultaneously, and are compensated by insurers rather than charging you a fee. Brokers can also help if you're self-employed and unsure how to estimate income for subsidy purposes, if you have a specific specialist or hospital you need covered (network matters enormously), or if you qualify for Cost-Sharing Reductions and want to understand which Silver plan structure gives you the best out-of-pocket protection for your expected healthcare usage. During open enrollment, booking a 30-minute appointment with a navigator or broker before finalizing your plan selection can easily save thousands in out-of-pocket costs over the year.</p>
+  </div>
+</div>
+
+<!-- E-E-A-T Attribution -->
+<div style="background:#f0faf6;border-top:1px solid #d1e8df;padding:20px 24px;text-align:center;font-size:0.83rem;color:#6b7280;">
+  <p>Written by the <strong><a href="/about.html" style="color:#0f9e6e;text-decoration:none;">FreeInsuranceIQ Editorial Team</a></strong> &nbsp;&middot;&nbsp; Last updated: <strong>August 2026</strong></p>
+  <p style="margin-top:6px;max-width:700px;margin-left:auto;margin-right:auto;">ACA subsidy calculations use CMS-published Federal Poverty Level guidelines and marketplace benchmark premium data from Healthcare.gov. Updated annually with new FPL thresholds.</p>
+</div>
+
+<section style="background:#fff;border-top:2px solid #e5f0ea;padding:32px 24px;text-align:center;">
+  <h2 style="font-size:1.1rem;font-weight:700;color:#0f4c2e;margin-bottom:18px;">More Free Insurance Calculators</h2>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:700px;margin:0 auto;">
+    <a href="/life-insurance-calculator.html" style="display:inline-block;padding:10px 18px;background:#f0faf6;border:1px solid #b7deca;border-radius:8px;color:#0f4c2e;font-size:0.9rem;font-weight:600;text-decoration:none;">Life Insurance Calculator</a>
+    <a href="/auto-insurance-calculator.html" style="display:inline-block;padding:10px 18px;background:#f0faf6;border:1px solid #b7deca;border-radius:8px;color:#0f4c2e;font-size:0.9rem;font-weight:600;text-decoration:none;">Auto Insurance Calculator</a>
+    <a href="/home-insurance-calculator.html" style="display:inline-block;padding:10px 18px;background:#f0faf6;border:1px solid #b7deca;border-radius:8px;color:#0f4c2e;font-size:0.9rem;font-weight:600;text-decoration:none;">Home Insurance Calculator</a>
+    <a href="/renters-insurance-calculator.html" style="display:inline-block;padding:10px 18px;background:#f0faf6;border:1px solid #b7deca;border-radius:8px;color:#0f4c2e;font-size:0.9rem;font-weight:600;text-decoration:none;">Renters Insurance Calculator</a>
+    <a href="/disability-insurance-calculator.html" style="display:inline-block;padding:10px 18px;background:#f0faf6;border:1px solid #b7deca;border-radius:8px;color:#0f4c2e;font-size:0.9rem;font-weight:600;text-decoration:none;">Disability Insurance Calculator</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 FreeInsuranceIQ &nbsp;&middot;&nbsp; <a href="/">Home</a> &nbsp;&middot;&nbsp; <a href="/about.html">About</a> &nbsp;&middot;&nbsp; <a href="/editorial-policy.html">Editorial Policy</a> &nbsp;&middot;&nbsp; <a href="/privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="/terms.html">Terms of Use</a> &nbsp;&middot;&nbsp; <a href="/contact.html">Contact</a></p>
+  <p style="margin-top:8px; font-size:0.78rem;">Results are estimates only. Not insurance advice. Consult a licensed insurance professional before making coverage decisions.</p>
+  <p style="margin-top:12px; font-size:0.82rem; color:#d1d5db; max-width:640px; margin-left:auto; margin-right:auto; line-height:1.6;">💡 Some links on this site are affiliate links — clicking them costs you nothing extra. The small commission we earn is what helps us keep the lights on and every calculator on this site free, forever. Think of it as a way to support us while you shop for something you were already looking for. We appreciate it more than you know.</p>
+  <p style="margin-top:12px; font-size:0.82rem; color:#d1d5db; max-width:640px; margin-left:auto; margin-right:auto; line-height:1.6;">📬 <strong style="color:#ffffff;">Get the FreeIQ Weekly Newsletter</strong> — one useful finance, insurance, or legal insight per week, free. <a href="https://freeiqmedia.substack.com" target="_blank" rel="noopener" style="color:#f59e0b; text-decoration:underline;">Subscribe at freeiqmedia.substack.com →</a> No spam. Unsubscribe anytime.</p>
+</footer>
+<script>
+  // 2026 FPL baselines (48 contiguous states)
+  const FPL_BASE = { 1:15650, 2:21150, 3:26650, 4:32150, 5:37650, 6:43150, 7:48650, 8:54150 };
+  // Required contribution % by FPL band (2026 — ARP enhanced subsidies expired Jan 1, 2026)
+  function getContribPct(fplPct) {
+    if (fplPct <= 1.0) return 0;
+    if (fplPct <= 1.33) return 0;
+    if (fplPct <= 1.5)  return 0.021;
+    if (fplPct <= 2.0)  return 0.06;
+    if (fplPct <= 2.5)  return 0.08;
+    if (fplPct <= 3.0)  return 0.09;
+    if (fplPct <= 4.0)  return 0.0996;
+    return null; // Above 400% FPL = no subsidy in 2026
+  }
+  // Benchmark Silver premium estimate by age (national avg 2026)
+  function getBenchmarkPremium(age) {
+    if (age < 25) return 310;
+    if (age < 30) return 340;
+    if (age < 35) return 375;
+    if (age < 40) return 415;
+    if (age < 45) return 480;
+    if (age < 50) return 565;
+    if (age < 55) return 680;
+    if (age < 60) return 820;
+    return 950;
+  }
+
+  function calcHealth() {
+    const size   = +document.getElementById('hs-size').value;
+    const income = +document.getElementById('hs-income').value;
+    const age    = +document.getElementById('hs-age').value;
+    const plan   = document.getElementById('hs-plan').value;
+
+    const fpl100 = FPL_BASE[Math.min(size, 8)] || 54150;
+    const fplPct  = income / fpl100;
+    const benchmarkMonthly = getBenchmarkPremium(age);
+
+    // Plan adjustment
+    const planAdj = { bronze: 0.72, silver: 1.0, gold: 1.28 };
+    const fullPremium = benchmarkMonthly * planAdj[plan];
+
+    const contribPct = getContribPct(fplPct);
+    const maxContrib = (income * contribPct) / 12;
+    let netPremium, subsidy;
+
+    if (fplPct < 1.0) {
+      // Below 100% FPL — Medicaid territory
+      subsidy = 0;
+      netPremium = fullPremium;
+    } else if (fplPct > 4.0) {
+      // Above 400% FPL = no federal subsidy in 2026 (ARP enhanced subsidies expired)
+      subsidy = 0;
+      netPremium = fullPremium;
+    } else {
+      subsidy = Math.max(0, fullPremium - maxContrib);
+      netPremium = Math.max(0, fullPremium - subsidy);
+    }
+
+    document.getElementById('hs-subsidy').textContent = '$' + Math.round(subsidy) + '/mo';
+    document.getElementById('hs-net').textContent = '$' + Math.round(netPremium) + '/mo';
+    document.getElementById('hs-fpl').textContent = (fplPct * 100).toFixed(0) + '% FPL';
+    document.getElementById('hs-full').textContent = '$' + Math.round(fullPremium) + '/mo';
+    document.getElementById('hs-annual').textContent = '$' + Math.round(subsidy * 12).toLocaleString() + '/yr';
+
+    let note = '';
+    if (fplPct < 1.0) {
+      note = '⚠️ Your income may fall below 100% FPL. You likely qualify for Medicaid — contact your state Medicaid office for free or very low-cost coverage.';
+    } else if (fplPct <= 1.5) {
+      note = '✅ At your income level, you may qualify for a $0 monthly premium Silver plan with significant cost-sharing reductions. Enroll at healthcare.gov during open enrollment.';
+    } else if (fplPct <= 2.5) {
+      note = '💡 You qualify for solid subsidy support. A Silver plan with CSR benefits is likely your best value at this income level — it has a lower deductible than the premium alone would suggest.';
+    } else if (fplPct <= 4.0) {
+      note = '💡 You qualify for ACA premium tax credits. Shop multiple plans — the subsidy applies regardless of which metal tier you choose.';
+    } else {
+      note = '⚠️ Above 400% FPL — no federal subsidy available in 2026. Enhanced ARP subsidies expired January 1, 2026. Visit healthcare.gov to see unsubsidized plan options, or check if your state offers its own supplement.';
+    }
+    document.getElementById('hs-note').textContent = note;
+    document.getElementById('health-result').classList.add('show');
+
+    // Live donut chart — Your Premium vs Subsidy vs Full
+    const chartWrap = document.getElementById('health-chart-wrap');
+    chartWrap.style.display = 'block';
+    const ctx = document.getElementById('healthChart').getContext('2d');
+    if (window._healthChart) window._healthChart.destroy();
+    window._healthChart = new Chart(ctx, {
+      type: 'doughnut',
+      data: {
+        labels: ['Your Premium', 'Government Subsidy'],
+        datasets: [{ data: [Math.round(netPremium), Math.round(subsidy)], backgroundColor: ['#0f9e6e','#10B981'], borderWidth: 2, borderColor: '#fff' }]
+      },
+      options: {
+        responsive: false, animation: { duration: 600 },
+        plugins: { legend: { position: 'bottom', labels: { font: { size: 12 }, padding: 12 } } }
+      }
+    });
+  }
+
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const isOpen = answer.classList.contains('open');
+    document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+    if (!isOpen) { answer.classList.add('open'); btn.classList.add('open'); }
+  }
+  lucide.createIcons();
+</script>
+</body>
+</html>
