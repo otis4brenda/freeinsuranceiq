@@ -25,10 +25,29 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Stage public site files
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          # Publish only public website assets. Internal notes, agent state,
+          # and content-addition logs stay in the repository and are not deployed.
+          shopt -s nullglob
+          for f in *.html ads.txt robots.txt sitemap.xml CNAME favicon.svg .nojekyll author-brenda-kay.jpg; do
+            if [ -e "$f" ]; then
+              cp -a "$f" _site/
+            fi
+          done
+          # Internal leftover / non-page HTML must not be published.
+          rm -f _site/homepage-editorial-section.html
+          if [ -d blog ]; then cp -a blog _site/; fi
+          if [ -d assets ]; then cp -a assets _site/; fi
+          if [ -d images ]; then cp -a images _site/; fi
+          echo "Staged public files:"
+          find _site -type f | sort
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
